@@ -13,6 +13,7 @@ A curated collection of foundational combinational and sequential RTL designs wr
 | [`ripple_counter/`](ripple_counter/README.md) | 4-bit asynchronous ripple up-counter built from a 6-NAND edge-triggered D flip-flop | **Structural + Gate-level** | `ripple_counter.srcs/sim_1/new/tb.v` |
 | [`ripple_carry_adder/`](ripple_carry_adder/README.md) | 4-bit ripple carry adder cascaded from gate-level full adders | **Structural + Gate-level** | `ripple_carry_adder.srcs/sim_1/new/tb.v` |
 | [`shift_registers/`](shift_registers/README.md) | Complete set of 4-bit shift registers: SISO, SIPO, PISO, and PIPO | **Behavioral** | `siso_tb.v`, `sipo_tb.v`, `piso_tb.v`, `pipo_tb.v` |
+| [`flash_adc/`](flash_adc/) | 4-bit flash ADC with clock-divided sampler (12,500 cycles/sample), 16-level uniform quantizer, and one-hot encoder | **Structural + Behavioral** | `flash_adc.srcs/sim_1/new/adc_tb.v` |
 
 *Note: Switch-level modeling is not used in this repository.*
 
@@ -25,6 +26,7 @@ verilog-digital-design/
 ├── ripple_counter/
 ├── ripple_carry_adder/
 ├── shift_registers/
+├── flash_adc/
 ├── .gitignore
 └── README.md
 ```
