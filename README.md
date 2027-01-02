@@ -1,8 +1,6 @@
 # Verilog Digital Design Fundamentals (Vivado)
 
-A curated collection of foundational combinational and sequential RTL designs written in **Verilog HDL** and verified in **AMD Xilinx Vivado v2025.2**, covering **gate-level**, **behavioral**, and **structural** modeling styles.
-
-> Larger, system-level FPGA projects (**16-QAM Audio Transceiver**, **Traffic Light FSM Controller**, and **FIFO-Buffered Pipelined Multiplier**) are maintained as standalone repositories on my profile.
+A curated collection of foundational combinational and sequential RTL designs written in **Verilog HDL** and verified in **AMD Xilinx Vivado v2025.2**, covering **gate-level**, **behavioral**, and **dataflow** modeling styles.
 
 ## Projects Included
 
@@ -10,10 +8,10 @@ A curated collection of foundational combinational and sequential RTL designs wr
 | --- | --- | --- | --- |
 | [`alu/`](alu/README.md) | 4-bit combinational ALU with 8 operations (including 4×4 multiply) and `s`, `z`, `ov`, `cy` flags | **Behavioral** | `alu.srcs/sim_1/new/tb.v` |
 | [`up_down_and_modulo_counter/`](up_down_and_modulo_counter/README.md) | Synchronous 4-bit up/down counter and parameterized modulo up/down counter (`low`, `high`) | **Behavioral** | `tb.v`, `modulo_tb.v` |
-| [`ripple_counter/`](ripple_counter/README.md) | 4-bit asynchronous ripple up-counter built from a 6-NAND edge-triggered D flip-flop | **Structural + Gate-level** | `ripple_counter.srcs/sim_1/new/tb.v` |
-| [`ripple_carry_adder/`](ripple_carry_adder/README.md) | 4-bit ripple carry adder cascaded from gate-level full adders | **Structural + Gate-level** | `ripple_carry_adder.srcs/sim_1/new/tb.v` |
+| [`ripple_counter/`](ripple_counter/README.md) | 4-bit asynchronous ripple up-counter built from a 6-NAND edge-triggered D flip-flop | **dataflow + Gate-level** | `ripple_counter.srcs/sim_1/new/tb.v` |
+| [`ripple_carry_adder/`](ripple_carry_adder/README.md) | 4-bit ripple carry adder cascaded from gate-level full adders | **dataflow + Gate-level** | `ripple_carry_adder.srcs/sim_1/new/tb.v` |
 | [`shift_registers/`](shift_registers/README.md) | Complete set of 4-bit shift registers: SISO, SIPO, PISO, and PIPO | **Behavioral** | `siso_tb.v`, `sipo_tb.v`, `piso_tb.v`, `pipo_tb.v` |
-| [`flash_adc/`](flash_adc/) | 4-bit flash ADC with clock-divided sampler (12,500 cycles/sample), 16-level uniform quantizer, and one-hot encoder | **Structural + Behavioral** | `flash_adc.srcs/sim_1/new/adc_tb.v` |
+| [`flash_adc/`](flash_adc/) | 4-bit flash ADC with clock-divided sampler (12,500 cycles/sample), 16-level uniform quantizer, and one-hot encoder | **dataflow + Behavioral** | `flash_adc.srcs/sim_1/new/adc_tb.v` |
 
 *Note: Switch-level modeling is not used in this repository.*
 
